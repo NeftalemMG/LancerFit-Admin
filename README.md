@@ -61,9 +61,7 @@ All data flows through `src/api/client.js`. Every page calls this module and nev
 
 Seasons are never stored; they are computed from each challenge's start date, so grouping stays correct as dates change. The daily quest selection is deterministic per date, so the same 3 quests show all day without any storage, and admins can override any single day. Every recoverable error surfaces as a small toast; render crashes are contained per page by error boundaries.
 
-#### Added in this revision
-
-Challenges now carry images. On the create page you pick from type-matched suggestions, paste a URL, or upload a file; the image shows on the challenge cards and the live preview. Empty the arrays in `src/data/challengeImages.js` to drop the built-in suggestions. Each season group is headed by a custom SVG crest from `src/components/SeasonBadge.jsx`.
+Challenges carry images. On the create page you pick from type-matched suggestions, paste a URL, or upload a file; the image shows on the challenge cards and the live preview. Empty the arrays in `src/data/challengeImages.js` to drop the built-in suggestions. Each season group is headed by a custom SVG crest from `src/components/SeasonBadge.jsx`.
 
 Validation and leaderboard screens render each student's identity (knight avatar, country flag, faculty crest) via `src/components/StudentIdentity.jsx`, backed by `KnightAvatar.jsx` and `Glyphs.jsx` ported from the mobile prototype.
 
