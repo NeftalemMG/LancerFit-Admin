@@ -1,0 +1,3 @@
+Place the official Lancers shield PNG in this folder as logo.png and the app
+will use it everywhere automatically. Until then a built-in SVG recreation of
+the shield is rendered instead.
